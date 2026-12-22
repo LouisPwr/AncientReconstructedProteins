@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Comments and docstrings: American spelling.
 # Logic unchanged.
-"""s20a: validation input for the new eggNOG-mapper installation: the 646 already-modeled sequences of the 663,
+"""s20a: part of the input of s20e: the 646 already-modeled sequences of the 663,
 copied verbatim (header and sequence) from the original eggNOG input P3/.../pool_id/foldseek_fasta/all.fasta.
 Output: eggnog_17/validation_646/input_646.fasta
 """

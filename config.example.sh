@@ -100,8 +100,7 @@ export ANCPROT_KPC_ENV=/path/to/kpc_1.3.0
 # Python environment with eggNOG-mapper 2.1.12 (envs/emapper_2.1.12.yml): bin/python3, bin/emapper.py.
 export ANCPROT_EMAPPER_ENV=/path/to/emapper_2.1.12
 
-# Directory with one folder per DIAMOND release, each holding the diamond binary:
-# diamond_2.1.11/ (production eggNOG-mapper run) and the releases compared by s20c_diamond_probe.sh.
+# Directory with the folder diamond_2.1.11/, which holds the diamond binary of the eggNOG-mapper run (s20e).
 export ANCPROT_DIAMOND_ROOT=/path/to/diamond_releases
 
 # Conda environment with AdDeam 1.0.0 (envs/addeam_1.0.0.yml): bin/addeam-bam2prof.py,

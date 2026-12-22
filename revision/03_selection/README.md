@@ -40,10 +40,8 @@ folders of the folding, search and annotation steps. The scripts in `661/` write
 | `s17_colabfold_17_summary.py` | Selected model of each of the 17 (highest pTM, rule of the original run). | `colabfold_17/`, `$ANCPROT_FIRST_VERSION/F3_recompute/` | `out/s17_colabfold_17_summary.tsv` | the models of the 17 |
 | `s18a_stage_663_models.py`, `s18_foldseek_663.sh` | Stages the 663 selected models; Foldseek 11 clustering of the 663 (superseded by `661/`) and AlphaFold DB search of the 17 (used). | `out/new_set.tsv`, `$ANCPROT_RESULTS/colabfold/nr/MODEL_OUT`, `colabfold_17/`; `$ANCPROT_FOLDSEEK`, `$ANCPROT_AFDB` | `foldseek_663/` (`models_663.tsv`, `search/new17_afdb.tsv`) | Methods (AlphaFold DB search of the 17 with Foldseek 11) |
 | `s19a_afdb_tplddt_17.py` | Reference pLDDT of the best AlphaFold DB hits of the 17 (AFDB API, network access). | `foldseek_663/search/`, `$ANCPROT_RESULTS/foldseek/pdbout/` | `afdb_pdbout_17/tplddt_17.tsv` | pLDDT of the matched database models (Figure 3) |
-| `s19b_eggnog_input_17.py`, `s20_eggnog_17.sh` | eggNOG-mapper input of the 17; first run with the bundled DIAMOND 2.0.11 and validation run on the 646 (superseded). | `foldseek_fasta/all.fasta` of the workflow; `$ANCPROT_EMAPPER_ENV`, `$ANCPROT_RESULTS/eggnog/db` | `eggnog_17/` | superseded by `s20e` |
-| `s20a_eggnog_validation_input.py`, `s20b_eggnog_validation_compare.py` | Validation input (the 646) and comparison with the original eggNOG output. | `$ANCPROT_RESULTS/eggnog/results/eggnog_output.emapper.annotations`, `eggnog_17/` | `eggnog_17/validation_646/`, log | no number of the paper |
-| `s20c_diamond_probe.sh`, `s20d_probe_compare.py` | Which DIAMOND release reproduces the original annotation (probe set of 55 sequences). | `$ANCPROT_DIAMOND_ROOT/diamond_<version>/`, `$ANCPROT_EMAPPER_ENV` | `eggnog_17/diamond_probe/v<version>/`, log | no number of the paper |
-| `s20e_eggnog_663_diamond2111.sh`, `s20f_split_and_validate.py` | Production run on all 663 with DIAMOND 2.1.11; extracts the 17 and validates the 646 against the original output. | as above | `eggnog_17/run663_diamond2.1.11/`, `eggnog_17/out/eggnog_17.emapper.*` | annotation of the 17 (Methods) |
+| `s19b_eggnog_input_17.py`, `s20a_eggnog_input_646.py` | eggNOG-mapper input: the 17 and the other 646 sequences. | `foldseek_fasta/all.fasta` of the workflow, `foldseek_663/models_663.tsv` | `eggnog_17/input_17.fasta`, `eggnog_17/validation_646/input_646.fasta` | input of `s20e` |
+| `s20e_eggnog_663_diamond2111.sh`, `s20f_extract_17.py` | eggNOG-mapper run on the 663; extracts the rows of the 17. | `eggnog_17/`; `$ANCPROT_EMAPPER_ENV`, `$ANCPROT_DIAMOND_ROOT`, `$ANCPROT_RESULTS/eggnog/db` | `eggnog_17/run663_diamond2.1.11/`, `eggnog_17/out/eggnog_17.emapper.*` | annotation of the 17 (Methods) |
 
 ## Step 5 and the 661 (`661/`)
 
@@ -54,7 +52,6 @@ folders of the folding, search and annotation steps. The scripts in `661/` write
 | `s07_task2_consequences_661.py` | The counts and consequences of `s07` recomputed for the 661. | `out/` (step-1 candidates, step 2, new set, task-2 tables), `661/set_661.tsv`, ID lists | `661/selection/task2_*_661.tsv` | Methods (15,058 and 16,482 lost targets; 21 targets / 22 ORFs; 433 targets, 76 / 76, 62 / 46; 21 sequences depend on the file order) |
 | `stage_661_models.py` | Links to the selected model of each of the 661. | `foldseek_663/models_663.tsv`, `661/set_661.tsv` | `661/foldseek_661/models_661.tsv`, `pdbs_661/` | input of the clustering |
 | `foldseek_cluster_661.sh [BASE PDB_DIR PREFIX]` | Foldseek 11 `easy-cluster -c 0.9 -e 0.01 --min-seq-id 0.3` of the 661 models. `foldseek_cluster_661.log` is the log of the run (machine name removed). | `661/foldseek_661/pdbs_661/`; `$ANCPROT_FOLDSEEK` | `661/foldseek_661/cluster/new661_cluster.tsv` | 445 clusters (Methods; Supplementary Section S4) |
-| `eggnog_644_agreement.py` | eggNOG re-annotation (DIAMOND 2.1.11) vs the original annotation for the 644 first-batch sequences of the 661. | `$ANCPROT_RESULTS/eggnog/results/eggnog_output.emapper.annotations`, `eggnog_17/run663_diamond2.1.11/`, `$ANCPROT_WORK/05_structure_function/f3_661/models_661_full.tsv` | `661/selection/eggnog_644_agreement.tsv` | no number of the paper |
 
 ## Order (as run)
 
@@ -76,21 +73,19 @@ python3 -I $D/s14_unmodelled_original_holders.py;  python3 -I $D/s15_extract_unm
 python3 -I $D/s16a_colabfold_input.py;  bash $D/s16_colabfold_17.sh;  python3 -I $D/s17_colabfold_17_summary.py
 python3 -I $D/s18a_stage_663_models.py; bash $D/s18_foldseek_663.sh
 python3 $D/s19a_afdb_tplddt_17.py;  python3 $D/s19b_eggnog_input_17.py
-bash $D/s20_eggnog_17.sh;  python3 -I $D/s20a_eggnog_validation_input.py;  python3 -I $D/s20b_eggnog_validation_compare.py
-bash $D/s20c_diamond_probe.sh;  python3 -I $D/s20d_probe_compare.py
-bash $D/s20e_eggnog_663_diamond2111.sh;  python3 -I $D/s20f_split_and_validate.py
+mkdir -p eggnog_17/validation_646 eggnog_17/run663_diamond2.1.11;  python3 -I $D/s20a_eggnog_input_646.py
+cat eggnog_17/input_17.fasta eggnog_17/validation_646/input_646.fasta > eggnog_17/run663_diamond2.1.11/input_663.fasta
+bash $D/s20e_eggnog_663_diamond2111.sh;  python3 -I $D/s20f_extract_17.py
 # step 5 and the 661
 python3 -I $D/661/select_661_perorf.py --new-set out/new_set.tsv \
     --orf-table "$ANCPROT_WORK/01_perorf_damage/orf_table_kapk.tsv.gz" \
     --out 661/set_661.tsv --removed 661/removed_2.tsv --check out/task3_perorf_damage.tsv
 python3 -I $D/661/set_counts_661.py;  python3 -I $D/661/s07_task2_consequences_661.py
 python3 -I $D/661/stage_661_models.py;  bash $D/661/foldseek_cluster_661.sh
-# after 05_structure_function/f3_661 step 1 (models_661_full.tsv):
-python3 -I $D/661/eggnog_644_agreement.py
 ```
 
-`s20`, `s20c` and `s20e` run eggNOG-mapper from `$ANCPROT_EMAPPER_ENV` (`envs/emapper_2.1.12.yml`) with the DIAMOND
-binary of `$ANCPROT_DIAMOND_ROOT/diamond_2.1.11/` first on `PATH` (s20e), and the original eggNOG 5.0.2 database of the
+`s20e` runs eggNOG-mapper from `$ANCPROT_EMAPPER_ENV` (`envs/emapper_2.1.12.yml`) with the DIAMOND
+binary of `$ANCPROT_DIAMOND_ROOT/diamond_2.1.11/` first on `PATH`, and the original eggNOG 5.0.2 database of the
 workflow (`$ANCPROT_RESULTS/eggnog/db`, read only).
 
 ## Model choice of the 17: ties
@@ -117,8 +112,9 @@ not recomputed.
 
 ## Changes for the deposit
 
-Paths, interpreter lines and comments only (see the header of each script). `s01` and `s02` read the
+Paths, interpreter lines and comments only (see the header of each script); `s20f` without its second part, a comparison
+that no result uses. `s01` and `s02` read the
 notebooks deposited in `workflow/selection/notebooks/`, `s05` the notebook `04_pathway_match.ipynb` of the repository
 root. The functions these scripts call are identical to those of the notebooks that were run, apart from
 comments added in the deposited copies.
-`s20c` and `s20e` find eggNOG-mapper in `$ANCPROT_EMAPPER_ENV` and DIAMOND in `$ANCPROT_DIAMOND_ROOT`.
+`s20e` finds eggNOG-mapper in `$ANCPROT_EMAPPER_ENV` and DIAMOND in `$ANCPROT_DIAMOND_ROOT`.
