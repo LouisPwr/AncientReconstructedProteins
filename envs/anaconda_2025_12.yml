@@ -1,0 +1,16 @@
+# ancprot-anaconda: the Python 3.13 interpreter of an Anaconda 2025.12 installation, used
+# for the structure and function analyses (Figure 3, Table 3, Tables S2-S3), the filter
+# provenance tables and most analyses of the 661-sequence set (see envs/README.md).
+# As run: Anaconda Distribution 2025.12 (base environment), Python 3.13.9.
+# Only packages that the scripts import are listed.
+name: ancprot-anaconda
+channels:
+  - defaults
+dependencies:
+  - python=3.13.9
+  - pandas=2.3.3
+  - numpy=2.3.5
+  - scipy=1.16.3
+  - matplotlib=3.10.6
+  - seaborn=0.13.2
+  - pillow=12.0.0

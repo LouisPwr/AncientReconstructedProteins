@@ -1,0 +1,122 @@
+# SLURM resources per rule of the trimmed pipeline (reduced from the cluster.yaml of the original run;
+# rules without an entry use __default__). "partition: all" is the partition name of the original cluster.
+__default__:
+  time: 12:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 1
+  memory: 100G
+  partition: all
+
+initial_stats:
+  time: 1:00:00
+  nodes: 1
+  ntasks_per_node: 2
+  cpus_per_task: 16
+  memory: 100G
+  partition: all
+
+read_rename:
+  time: 1:00:00
+  nodes: 1
+  ntasks_per_node: 2
+  cpus_per_task: 16
+  memory: 100G
+  partition: all
+
+assm_input_1:
+  time: 1:00:00
+  nodes: 1
+  ntasks_per_node: 2
+  cpus_per_task: 16
+  memory: 100G
+  partition: all
+
+assm_input_2:
+  time: 1:00:00
+  nodes: 1
+  ntasks_per_node: 2
+  cpus_per_task: 16
+  memory: 100G
+  partition: all
+
+assembly_megahit:
+  time: 6:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 64
+  memory: 300G
+  partition: all
+
+assembly_carpedeam:
+  time: 6:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 64
+  memory: 300G
+  partition: all
+
+assembly_prokka_mmseqs_evaluation_carpedeam:
+  time: 12:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 28
+  memory: 256G
+  partition: all
+
+assembly_prokka_mmseqs_evaluation_megahit:
+  time: 12:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 28
+  memory: 256G
+  partition: all
+
+assembly_mmseqs_evaluation_carpedeam:
+  time: 12:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 32
+  memory: 256G
+  partition: all
+
+assembly_mmseqs_evaluation_megahit:
+  time: 12:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 32
+  memory: 256G
+  partition: all
+
+orf_mapping_carpedeam:
+  time: 23:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 9
+  memory: 32G
+  partition: all
+
+orf_mapping_megahit:
+  time: 23:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 9
+  memory: 32G
+  partition: all
+
+contig_mapping_carpedeam:
+  time: 23:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 16
+  memory: 32G
+  partition: all
+
+contig_mapping_megahit:
+  time: 23:00:00
+  nodes: 1
+  ntasks_per_node: 1
+  cpus_per_task: 16
+  memory: 32G
+  partition: all
+

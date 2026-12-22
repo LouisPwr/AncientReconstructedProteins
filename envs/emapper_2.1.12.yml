@@ -1,0 +1,23 @@
+# ancprot-emapper: eggNOG-mapper 2.1.12 with DIAMOND 2.1.11, used to annotate the 17
+# sequences folded separately.
+# As run: a Python venv on Python 3.8.8 (Anaconda 2021.05) with the pip packages below
+# (pip freeze), and the official static DIAMOND 2.1.11 binary (diamond-linux64.tar.gz of the
+# DIAMOND GitHub release v2.1.11) placed first on PATH. eggNOG-mapper takes "diamond" from PATH;
+# its bundled DIAMOND 2.0.11 was NOT used (it does not reproduce the original annotations).
+# Database: eggNOG 5.0.2 (eggnog.db, eggnog_proteins.dmnd) in $ANCPROT_EGGNOG_DATA, used with
+#   emapper.py --data_dir $ANCPROT_EGGNOG_DATA --itype proteins --go_evidence all --target_orthologs all
+# bioconda's diamond=2.1.11 is listed as the conda equivalent of the static binary.
+name: ancprot-emapper
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.8.8
+  - bioconda::diamond=2.1.11
+  - pip
+  - pip:
+      - eggnog-mapper==2.1.12
+      - biopython==1.76
+      - numpy==1.24.4
+      - psutil==5.9.8
+      - XlsxWriter==1.4.3

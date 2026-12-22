@@ -1,0 +1,106 @@
+# Snakemake configuration of the trimmed pipeline, reduced to the keys used by the Snakefile and
+# the rules in rules/; values as in the original run. ${ANCPROT_...} are the variables of
+# config.example.sh at the repository root. Create config/config.yaml after sourcing config.sh:
+#   envsubst < config/config.example.yaml > config/config.yaml
+# Basic config File
+wdir: "${ANCPROT_PIPELINE_DIR}"   # Snakemake working directory (absolute path); originally this folder
+sdir: "${ANCPROT_PROJECT}/data/reads/readsPool"   # raw paired-end FASTQ files (columns fw_reads, rev_reads)
+rdir: "${ANCPROT_RESULTS}"
+
+sample_file_read: "../sample_id_greenland.txt"   # the 67 KapK runs; read after workdir, so relative to wdir
+
+nr: "${ANCPROT_NR_DB}/nr"
+db_name: "nr"
+
+###############################################################################
+#
+# Common config values
+#
+###############################################################################
+#Add binary paths
+seqkit_bin: "seqkit"   # seqkit 2.9.0
+tadpole_bin: "tadpole.sh"   # BBTools 38.31
+mmseqs_bin: "mmseqs"   # MMseqs2 commit 3bcbdbab (nr search)
+carpedeam_bin: "carpedeam"   # CarpeDeam commit fb24433 (v1.0.0-29-gfb24433)
+megahit_bin: "megahit"   # MEGAHIT v1.2.9
+megahit_tk_bin: "megahit_toolkit"
+prodigal_bin: "prodigal"   # Prodigal v2.6.3
+bwa_bin: "bwa"   # bwa 0.7.17
+samtools_bin: "samtools"   # samtools 1.13
+vsearch_bin: vsearch   # version not recorded
+bbnorm_bin: bbnorm.sh   # BBTools 38.31
+loglog_bin: loglog.sh   # BBTools 38.31
+leehom_bin: "leeHom"   # leeHom 1.2.17
+
+
+# Program parameters
+# Threads
+seqkit_threads: 16
+threads_16: 16
+threads_9: 9
+threads_32: 32
+threads_28: 28
+threads_64: 64
+threads_128: 128
+read_rename_threads: 16
+# Rename reads
+rename_reads: True
+read_minlen: 30
+
+# Read dereplication
+derep_parms: "--strand both --fastqout -"
+
+# Read extension
+# There are three options for extend reads:
+# 1. True: Reads are extended
+# 2. False: Reads are not extended
+# 3. "auto": Reads are extended depending on the column study_type in the sample file
+extend_reads: auto
+loglog_bits: 16
+loglog_hashes: 3
+loglog_table_cap: 0.5
+loglog_seed: 1234
+tadpole_mode: "extend"
+tadpole_length: 100
+tadpole_memory: "300G"
+tadpole_k: 17
+trimends: 9
+prefilter: 0
+# set to 0 for automatic, with a value run will be deterministic (in bytes)
+maxmem: "214748364800"
+ibb: f
+ecc: t
+ecco: f
+conservative: t
+
+# Normalize
+bbnorm_parms: "target=100 ecc=f overwrite=t min=2 usetmpdir=f k=17"
+bbnorm_memory: "200G"
+
+
+# carpedeam
+carpedeam_config:
+  configSafe: '--unsafe 0 --min-cov-safe 3 --split-memory-limit 450G' # Here reads are NOT in any 
+  configUnsafe: '--unsafe 1 --split-memory-limit 450G' # Here reads are NOT in any 
+
+  # config7020CarpeDeam15p5: '--remove-tmp-files 1 --max-seq-len 100000000 --min-contig-len 500 -e 0.001 --min-length 10 --alph-size nucl:4,aa:13 --split-memory-limit 200G --num-iterations nucl:14,aa:1 -k nucl:20,aa:11 --clust-min-seq-id 0.98 --clust-min-cov 0.97 --min-seq-id nucl:0.9,aa:0.95 --min-ryseq-id 0.99 --min-merge-seq-id 0.99 --min-seqid-corr-contigs 0.9  --min-ryseqid-corr-reads 0.99 --min-seqid-corr-reads 0.9 --ext-random-align 0.85 --likelihood-ratio-threshold 0.5 --num-iter-reads-only 5 --excess-penalty 0.0625 --unsafe 0 --k-ancient-contigs 22 --k-ancient-reads 20' # Here reads are NOT in any 
+  # config7022CarpeDeam15p5: '--remove-tmp-files 1 --max-seq-len 100000000 --min-contig-len 500 -e 0.001 --min-length 10 --alph-size nucl:4,aa:13 --split-memory-limit 200G --num-iterations nucl:14,aa:1 -k nucl:20,aa:11 --clust-min-seq-id 0.98 --clust-min-cov 0.97 --min-seq-id nucl:0.9,aa:0.95 --min-ryseq-id 0.99 --min-merge-seq-id 0.985 --min-seqid-corr-contigs 0.9  --min-ryseqid-corr-reads 0.99 --min-seqid-corr-reads 0.9 --ext-random-align 0.85 --likelihood-ratio-threshold 0.5 --num-iter-reads-only 5 --excess-penalty 0.0625 --unsafe 1 --k-ancient-contigs 22 --k-ancient-reads 20' # Here reads are NOT in any 
+# How the read input should be processed:
+
+# INPUT 1:
+# "raw": reads without any extension
+# "extended": reads with a gentle extension 
+#assm_input_1: ["raw", "extended"]
+assm_input_1: ["raw"]
+
+# INPUT 2:
+# "raw": reads without any treatment
+# "derep": reads dereplicated
+# "norm": reads passed through digital normalization
+#assm_input_2: ["raw", "derep", "norm"]
+assm_input_2: ["derep"]
+
+# MEGAHIT: assembly
+megahit_min_contig_length: 500
+megahit_config: 
+  config0: ""

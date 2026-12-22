@@ -1,0 +1,705 @@
+{
+ "input": "Figure_1.png",
+ "output": "Figure_1_661.png",
+ "preview": "Figure_1_661_preview.png",
+ "preview_width": 1800,
+ "print_boxes": true,
+ "values": {
+  "E_hits": "456,797 authenticated",
+  "G_clusters": "445",
+  "G_reps": "439",
+  "G_tm": "340",
+  "G_plddt": "226"
+ },
+ "fonts": {
+  "regular": "/usr/share/fonts/truetype/open-sans/OpenSans-Regular.ttf",
+  "bold": "/usr/share/fonts/truetype/open-sans/OpenSans-Bold.ttf",
+  "fallback": "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+  "fallback_chars": "→",
+  "fallback_scale": 0.92,
+  "fallback_dy": 0.0
+ },
+ "colors": {
+  "bg": "#FFFFFF",
+  "text": "#000000",
+  "annot": "#404040",
+  "cyl_fill": "#EEEEEE",
+  "cyan": "#00D4FF",
+  "green": "#34D000",
+  "orange": "#FFB500",
+  "purple": "#9600BF",
+  "red": "#D0000A",
+  "arrow_grey": "#666666"
+ },
+ "annotation_style": {
+  "font": "regular",
+  "size": 42,
+  "line_pitch": 51,
+  "color": "annot",
+  "separator": "  |  ",
+  "align": "left",
+  "one_segment_per_line": false,
+  "balance": true
+ },
+ "edits": [
+  {
+   "name": "A title cover",
+   "op": "fill",
+   "box": [
+    398,
+    140,
+    1052,
+    226
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "A title",
+   "op": "text",
+   "text": "Read Preparation",
+   "x": 724,
+   "baseline": 201,
+   "size": 69,
+   "align": "center"
+  },
+  {
+   "name": "A cyl1 cover",
+   "op": "fill",
+   "box": [
+    873,
+    357,
+    1107,
+    425
+   ],
+   "color": "cyl_fill"
+  },
+  {
+   "name": "A cyl2 cover",
+   "op": "fill",
+   "box": [
+    879,
+    507,
+    1123,
+    586
+   ],
+   "color": "cyl_fill"
+  },
+  {
+   "name": "A cyl3 cover",
+   "op": "fill",
+   "box": [
+    889,
+    652,
+    1134,
+    731
+   ],
+   "color": "cyl_fill"
+  },
+  {
+   "name": "A cyl1 text",
+   "op": "text",
+   "text": "Run 1",
+   "x": 996,
+   "baseline": 403,
+   "size": 52,
+   "align": "center"
+  },
+  {
+   "name": "A cyl2 text",
+   "op": "text",
+   "text": "Run 2",
+   "x": 996,
+   "baseline": 564,
+   "size": 52,
+   "align": "center"
+  },
+  {
+   "name": "A cyl3 text",
+   "op": "text",
+   "text": "Run n",
+   "x": 996,
+   "baseline": 710,
+   "size": 52,
+   "align": "center"
+  },
+  {
+   "name": "B label cover",
+   "op": "fill",
+   "box": [
+    1668,
+    280,
+    1740,
+    525
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "B label",
+   "op": "vtext",
+   "text": "Run n",
+   "x": 1719,
+   "y": 412,
+   "size": 56
+  },
+  {
+   "name": "C title cover",
+   "op": "fill",
+   "box": [
+    2818,
+    138,
+    3560,
+    228
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "C label move",
+   "op": "copy",
+   "src": [
+    2820,
+    140,
+    2912,
+    213
+   ],
+   "dst": [
+    2820,
+    47
+   ]
+  },
+  {
+   "name": "C title",
+   "op": "text",
+   "lines": [
+    "Contig Damage Screen &",
+    "ORF Prediction"
+   ],
+   "x": 3350,
+   "baseline": 107,
+   "line_pitch": 87,
+   "size": 69,
+   "align": "center"
+  },
+  {
+   "name": "D title line1 cover",
+   "op": "fill",
+   "box": [
+    4272,
+    45,
+    4832,
+    130
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "D title line1",
+   "op": "text",
+   "text": "ORF Read Mapping &",
+   "x": 4592,
+   "baseline": 107,
+   "size": 69,
+   "align": "center"
+  },
+  {
+   "name": "G title cover",
+   "op": "fill",
+   "box": [
+    270,
+    1276,
+    1068,
+    1358
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "G label move",
+   "op": "copy",
+   "src": [
+    274,
+    1280,
+    372,
+    1352
+   ],
+   "dst": [
+    274,
+    1193
+   ]
+  },
+  {
+   "name": "G title",
+   "op": "text",
+   "lines": [
+    "Structural Clustering &",
+    "Structure Search"
+   ],
+   "x": 789,
+   "baseline": 1248,
+   "line_pitch": 87,
+   "size": 69,
+   "align": "center"
+  },
+  {
+   "name": "G footer cover",
+   "op": "fill",
+   "box": [
+    446,
+    2008,
+    880,
+    2080
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "G footer text",
+   "op": "text",
+   "text": "Foldseek cluster, search",
+   "x": 454,
+   "baseline": 2061,
+   "size": 55
+  },
+  {
+   "name": "EF label cover",
+   "op": "fill",
+   "box": [
+    2768,
+    1462,
+    3283,
+    1705
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "EF label",
+   "op": "text",
+   "lines": [
+    "Keep ORFs whose best hit",
+    "(≥ 100 aa) is on the",
+    "methanogen / methanotroph",
+    "nr accession lists"
+   ],
+   "x": 3010,
+   "baseline": 1502,
+   "line_pitch": 62,
+   "size": 52,
+   "align": "center"
+  },
+  {
+   "name": "EF note",
+   "op": "annotation",
+   "text": "762,277 → 526,295 → 2,202 → 663 → | 661 sequences (653 methanogen / | 8 methanotroph list; 18 runs), | each also > 5% C→T on its own reads",
+   "x_range": [
+    2585,
+    3440
+   ],
+   "baseline": 2050,
+   "align": "center",
+   "max_bottom": 2380,
+   "one_segment_per_line": true
+  },
+  {
+   "name": "H text cover L",
+   "op": "fill",
+   "box": [
+    1100,
+    2982,
+    1338,
+    3064
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "H text cover R",
+   "op": "fill",
+   "box": [
+    1630,
+    2977,
+    1870,
+    3058
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "H text L",
+   "op": "text",
+   "lines": [
+    "KO terms →",
+    "KEGG modules"
+   ],
+   "x": 1217,
+   "baseline": 3020,
+   "line_pitch": 52,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "name": "H text R",
+   "op": "text",
+   "lines": [
+    "KO terms →",
+    "KEGG modules"
+   ],
+   "x": 1720,
+   "baseline": 3020,
+   "line_pitch": 52,
+   "size": 44,
+   "align": "center"
+  },
+  {
+   "name": "D arrow shorten",
+   "op": "fill",
+   "box": [
+    4576,
+    1008,
+    4614,
+    1165
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "G arrow shorten",
+   "op": "fill",
+   "box": [
+    722,
+    2130,
+    760,
+    2296
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "A annotation",
+   "op": "annotation",
+   "x_range": [
+    160,
+    1279
+   ],
+   "baseline": 1012,
+   "max_bottom": 1185,
+   "text": "67 runs (35 libraries) | 9.26 G merged reads → 4.30 G after deduplication (≥ 30 bp)"
+  },
+  {
+   "name": "B annotation",
+   "op": "annotation",
+   "x_range": [
+    1571,
+    2534
+   ],
+   "baseline": 1012,
+   "max_bottom": 1225,
+   "text": "3 configurations per run: MEGAHIT, CarpeDeam safe, CarpeDeam unsafe | 9.6 M contigs ≥ 500 bp"
+  },
+  {
+   "name": "C annotation",
+   "op": "annotation",
+   "x_range": [
+    2826,
+    3789
+   ],
+   "baseline": 1012,
+   "max_bottom": 1225,
+   "text": "contigs in damaged AdDeam clusters (> 5% C→T) | 40 of 67 runs | Prodigal -c: 1,931,752 complete ORFs"
+  },
+  {
+   "name": "D annotation",
+   "op": "annotation",
+   "x_range": [
+    4087,
+    5050
+   ],
+   "baseline": 1012,
+   "max_bottom": 1195,
+   "text": "≥ 100 mapped reads; AdDeam GMM k = 3; cluster > 5% C→T | 993,281 clustered → 568,158 authenticated ORFs"
+  },
+  {
+   "name": "E annotation",
+   "op": "annotation",
+   "x_range": [
+    3468,
+    4430
+   ],
+   "baseline": 2145,
+   "max_bottom": 2380,
+   "text": "vs NCBI nr (Feb 2025, 707 M seqs), E ≤ 1e-3 | {E_hits} ORFs with ≥ 1 hit"
+  },
+  {
+   "name": "F annotation",
+   "op": "annotation",
+   "x_range": [
+    1593,
+    2555
+   ],
+   "baseline": 2145,
+   "max_bottom": 2380,
+   "text": "ColabFold 1.5.5, 2 seeds × 5 models | 661 models"
+  },
+  {
+   "name": "G annotation",
+   "op": "annotation",
+   "x_range": [
+    280,
+    1243
+   ],
+   "baseline": 2145,
+   "max_bottom": 2291,
+   "text": "{G_clusters} clusters | {G_reps} representatives | (methanogen list, with an AFDB hit) | AFDB: TM ≥ 0.8: {G_tm} | pLDDT ≥ 90: {G_plddt}"
+  },
+  {
+   "name": "H annotation",
+   "op": "annotation",
+   "x_range": [
+    1001,
+    1963
+   ],
+   "baseline": 3270,
+   "max_bottom": 3398,
+   "text": "eggNOG-mapper on all 661 sequences | 205 KOs pooled | module completeness of the pooled set"
+  },
+  {
+   "name": "Future box remove",
+   "op": "fill",
+   "box": [
+    2322,
+    2300,
+    3678,
+    3368
+   ],
+   "color": "bg"
+  },
+  {
+   "name": "I frame",
+   "op": "rect",
+   "box": [
+    2333,
+    2493,
+    3665,
+    3221
+   ],
+   "width": 3,
+   "color": "text",
+   "dash": [
+    36,
+    22
+   ]
+  },
+  {
+   "name": "I footer divider",
+   "op": "hline",
+   "x_range": [
+    2333,
+    3665
+   ],
+   "y": 3118,
+   "width": 4,
+   "color": "text",
+   "dash": [
+    36,
+    22
+   ]
+  },
+  {
+   "name": "I label",
+   "op": "text",
+   "text": "(I)",
+   "x": 2335,
+   "baseline": 2468,
+   "size": 64
+  },
+  {
+   "name": "I title",
+   "op": "text",
+   "text": "Read-level Verification",
+   "x": 2999,
+   "baseline": 2482,
+   "size": 69,
+   "align": "center"
+  },
+  {
+   "name": "I toolbox icon",
+   "op": "copy",
+   "src": [
+    1052,
+    3128,
+    1148,
+    3208
+   ],
+   "dst": [
+    2384,
+    3128
+   ]
+  },
+  {
+   "name": "I footer text",
+   "op": "text",
+   "text": "samtools, pysam",
+   "x": 2516,
+   "baseline": 3186,
+   "size": 55
+  },
+  {
+   "name": "I pileup",
+   "op": "reads",
+   "origin": [
+    2385,
+    2705
+   ],
+   "read_height": 14,
+   "row_pitch": 26,
+   "read_color": "cyan",
+   "rows": [
+    [
+     [
+      15,
+      125
+     ],
+     [
+      180,
+      295
+     ],
+     [
+      320,
+      420
+     ]
+    ],
+    [
+     [
+      0,
+      100
+     ],
+     [
+      135,
+      260
+     ],
+     [
+      290,
+      400
+     ]
+    ],
+    [
+     [
+      55,
+      170
+     ],
+     [
+      205,
+      325
+     ],
+     [
+      350,
+      420
+     ]
+    ],
+    [
+     [
+      10,
+      120
+     ],
+     [
+      150,
+      270
+     ],
+     [
+      305,
+      415
+     ]
+    ],
+    [
+     [
+      35,
+      150
+     ],
+     [
+      215,
+      340
+     ]
+    ],
+    [
+     [
+      0,
+      90
+     ],
+     [
+      118,
+      245
+     ],
+     [
+      270,
+      380
+     ]
+    ],
+    [
+     [
+      70,
+      190
+     ],
+     [
+      225,
+      350
+     ],
+     [
+      370,
+      420
+     ]
+    ]
+   ],
+   "consensus_gap": 16,
+   "consensus_height": 22,
+   "consensus_x": [
+    0,
+    420
+   ],
+   "highlight_x": [
+    236,
+    250
+   ],
+   "highlight_color": "red",
+   "highlight_pad": 8,
+   "band_alpha": 0.18,
+   "band_outline_width": 0,
+   "labels": [
+    {
+     "text": "mapped reads",
+     "x": 2595,
+     "baseline": 2677,
+     "size": 42,
+     "align": "center",
+     "color": "text"
+    },
+    {
+     "text": "consensus",
+     "x": 2595,
+     "dy_below_consensus": 50,
+     "size": 42,
+     "align": "center",
+     "color": "text"
+    }
+   ]
+  },
+  {
+   "name": "I bullets",
+   "op": "bullets",
+   "x": 2850,
+   "baseline": 2691,
+   "size": 48,
+   "indent": 36,
+   "max_width": 790,
+   "line_pitch": 62,
+   "item_gap": 22,
+   "color": "text",
+   "items": [
+    "coverage, fragment length, MAPQ",
+    "base support at each differing position (all / damaged reads)",
+    "correct consensus; check other libraries"
+   ]
+  },
+  {
+   "name": "I annotation",
+   "op": "annotation",
+   "x_range": [
+    2333,
+    3665
+   ],
+   "baseline": 3270,
+   "max_bottom": 3398,
+   "text": "Recommended for every sequence that is interpreted individually | not applied in this study (dashed outline)"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+# ancprot-py312: the Python 3.12 interpreter used for Figure 2 and the numbers around it,
+# Supplementary Figure S2 and the 100% identity cohort (see envs/README.md for the scripts).
+# As run: the system Python of an Ubuntu 24.04 server with the distribution packages
+#   python3 3.12.3-0ubuntu2.1, python3-pandas 2.1.4+dfsg-7, python3-numpy 1:1.26.4+ds-6ubuntu1,
+#   python3-scipy 1.11.4-6build1, python3-matplotlib 3.6.3-1ubuntu5
+# i.e. on Ubuntu 24.04: apt install python3-pandas python3-numpy python3-scipy python3-matplotlib
+# The versions below are those packages. conda-forge may not provide matplotlib 3.6.3 for
+# Python 3.12; if the environment cannot be solved, use python=3.11 with the same packages.
+# Only packages that the scripts import are listed.
+name: ancprot-py312
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.3
+  - pandas=2.1.4
+  - numpy=1.26.4
+  - scipy=1.11.4
+  - matplotlib=3.6.3

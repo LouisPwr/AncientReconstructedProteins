@@ -2,25 +2,25 @@ rule assembly_prokka_mmseqs_evaluation_carpedeam:
     input:
         contigs=f'{config["rdir"]}/assembly/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.assm.carpedeam.{{config}}.fasta',
     output:
-        tsv=f'{config["rdir"]}/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.tsv',
+        tsv=f'{config["rdir"]}/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.tsv',
     wildcard_constraints:
         assm_input_1="\w+",
         assm_input_2="\w+",
         config="\w+",
     params:
         ancientFasta=f'{config["rdir"]}/assembly-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.mmseqs.carpedeam.{{config}}.ancient.fasta',
-        orfAA=f'{config["rdir"]}/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.ancient.orf.faa',
-        orfNuc=f'{config["rdir"]}/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.ancient.orf.fasta',
-        tmp=f'{config["rdir"]}/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}_tmp',
+        orfAA=f'{config["rdir"]}/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.ancient.orf.faa',
+        orfNuc=f'{config["rdir"]}/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.ancient.orf.fasta',
+        tmp=f'{config["rdir"]}/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}_tmp',
         mmseqs_bin=config["mmseqs_bin"],
         wdir=config["wdir"],
-        rdir=config["rdir"] + "/assembly-prokka-mmseqs-uniref90",
-        reference=config["uniref90"],
+        rdir=config["rdir"] + "/assembly-prokka-mmseqs-nr",
+        reference=config["nr"],
     threads: config["threads_28"]
     log:
-        mmseqs_log=f'{config["rdir"]}/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.log',
+        mmseqs_log=f'{config["rdir"]}/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.log',
     benchmark:
-        f'{config["rdir"]}/benchmarks/assembly-prokka-mmseqs-uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.bmk'
+        f'{config["rdir"]}/benchmarks/assembly-prokka-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.prokka.carpedeam.{{config}}.bmk'
     message:
         """--- assemblies vs. reference (carpedeam) """
     shell:
@@ -34,7 +34,7 @@ rule assembly_prokka_mmseqs_evaluation_carpedeam:
             exit 0
         fi
 
-        /home/ctools/conda/miniconda3/envs/prokka/bin/prodigal -c -i {params.ancientFasta} -a {params.orfAA} -d {params.orfNuc} >> {log.mmseqs_log} 2>&1
+        {config[prodigal_bin]} -c -i {params.ancientFasta} -a {params.orfAA} -d {params.orfNuc} >> {log.mmseqs_log} 2>&1
 
         {params.mmseqs_bin} easy-search \
             {params.orfAA} \

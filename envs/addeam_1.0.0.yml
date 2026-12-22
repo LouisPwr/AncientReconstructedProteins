@@ -1,0 +1,21 @@
+# ancprot-addeam: AdDeam 1.0.0, used for the repeat of the ORF-level damage profiles and
+# clustering (Supplementary Section S3; rerun_addeam.sh).
+# As run: a conda environment whose versions rerun_addeam.sh recorded at every start:
+#   addeam-1.0.0-py313h1510ab2_0, python-3.13.5, numpy-2.3.1, pandas-2.3.1,
+#   scikit-learn-1.7.0, scipy-1.16.0, pypdf2-3.0.1
+# Other dependencies that come with the addeam package (e.g. matplotlib-base, bam2prof) were
+# not recorded. The original ORF-level clustering used an AdDeam development version
+# (March 2025; its clustering
+# step is identical to commit f9841ff) and the contig screen an earlier development version; see the README.
+name: ancprot-addeam
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - bioconda::addeam=1.0.0
+  - python=3.13.5
+  - numpy=2.3.1
+  - pandas=2.3.1
+  - scikit-learn=1.7.0
+  - scipy=1.16.0
+  - pypdf2=3.0.1

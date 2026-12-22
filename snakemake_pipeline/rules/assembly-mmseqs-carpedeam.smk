@@ -9,7 +9,7 @@ rule assembly_mmseqs_evaluation_carpedeam:
         config="\w+",
     params:
         seqkit_bin   = config["seqkit_bin"],
-        ancientContigs="/net/mimer/mnt/tank/projects2/metagnm_asm/project3/data/results/ancient_headers_all.csv",
+        ancientContigs=f'{config["rdir"]}/ancient_headers_all.csv',
         ancientFasta=f'{config["rdir"]}/assembly-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.mmseqs.carpedeam.{{config}}.ancient.fasta',
         tmp=f'{config["rdir"]}/assembly-mmseqs-nr/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.mmseqs.carpedeam.{{config}}_tmp',
         mmseqs_bin=config["mmseqs_bin"],

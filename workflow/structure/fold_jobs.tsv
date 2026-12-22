@@ -1,0 +1,7 @@
+list	sequences	slurm_array	slurm_job	script	first_task_start	last_task_end	tasks_with_5_models_x_2_seeds	tasks_stopped_by_time_limit	note
+methanogen_mega	667	0-667	75113	copy of fold_sbatch.sh (not kept)	2025-03-19 16:19:19	2025-03-20 15:56:16	667	0	the copy differed from fold_sbatch.sh only in a3mlist and --array; task 667 had no input
+methanogen_safe	639	0-639	75546	copy of fold_sbatch.sh (not kept)	2025-03-19 19:41:51	2025-03-20 08:37:19	639	0	the copy differed from fold_sbatch.sh only in a3mlist and --array; task 639 had no input
+methanogen_unsafe	670	0-670	75561	copy of fold_sbatch.sh (not kept)	2025-03-19 19:45:33	2025-03-20 14:12:44	665	5	the copy differed from fold_sbatch.sh only in a3mlist and --array; task 670 had no input; 5 tasks reached the 2-hour limit
+methanotroph_mega	5	0-5	79597	fold_sbatch.sh (deposited)	2025-03-20 18:37:19	2025-03-20 18:54:07	5	0	task 5 had no input
+methanotroph_safe	13	0-12	79572	fold_sbatch2.sh (not deposited)	2025-03-20 18:36:52	2025-03-20 18:58:29	13	0	fold_sbatch2.sh differs from fold_sbatch.sh only in a3mlist and --array
+methanotroph_unsafe	10	0-12	79571	fold_sbatch3.sh (not deposited)	2025-03-20 18:37:13	2025-03-20 18:54:40	10	0	fold_sbatch3.sh differs from fold_sbatch.sh in a3mlist, --array and a restriction to one node; tasks 10-12 had no input

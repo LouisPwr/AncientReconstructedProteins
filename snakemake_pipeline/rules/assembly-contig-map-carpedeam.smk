@@ -8,8 +8,6 @@ rule contig_mapping_carpedeam:
     params:
         assm_input_1 = "{assm_input_1}",
         assm_input_2 = "{assm_input_2}",
-        # TSV file with filtered contigs (see your original TSV)
-        #tsv          = f'{config["rdir"]}/assembly-mmseqs-filter/filter_uniref90/{{smp}}.{{assm_input_1}}-{{assm_input_2}}.mmseqs.carpedeam.{{config}}_uniref90.tsv',
         seqkit_bin   = config["seqkit_bin"],
         bwa_bin      = config["bwa_bin"],        # new: path to BWA binary
         samtools_bin = config["samtools_bin"],

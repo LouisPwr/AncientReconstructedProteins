@@ -1,0 +1,4 @@
+slurm_out/
+slurm*
+.snakemake
+config/config.yaml

@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preferred citation (the preprint, until the paper is published) and this release."
+title: "Ancient Reconstructed Proteins: A Workflow for Recovering and Modeling Protein Structures from Ancient Metagenomes"
+type: software
+version: v2.0
+doi: 10.5281/zenodo.25167330
+repository-code: "https://github.com/LouisPwr/AncientReconstructedProteins"
+license: MIT
+authors:
+  - family-names: Kraft
+    given-names: Louis
+    affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark"
+    orcid: "https://orcid.org/0000-0002-6465-4973"
+  - family-names: Sackett
+    given-names: Peter Wad
+    affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark"
+    orcid: "https://orcid.org/0000-0003-3628-2807"
+  - family-names: Renaud
+    given-names: Gabriel
+    affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark; Department of Computer Science and Software Engineering, Laval University, Quebec, QC, Canada"
+    orcid: "https://orcid.org/0000-0002-0630-027X"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25167330
+    description: "Zenodo version DOI of release v2.0 (code and data), cited in the paper"
+preferred-citation:
+  type: article
+  title: "Ancient Reconstructed Proteins: A Framework for Resurrecting Protein Structures from Million-Year-Old Metagenomes"
+  authors:
+    - family-names: Kraft
+      given-names: Louis
+      affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark"
+      orcid: "https://orcid.org/0000-0002-6465-4973"
+    - family-names: Sackett
+      given-names: Peter Wad
+      affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark"
+      orcid: "https://orcid.org/0000-0003-3628-2807"
+    - family-names: Renaud
+      given-names: Gabriel
+      affiliation: "Department of Health Technology, Section for Bioinformatics, Technical University of Denmark, Kongens Lyngby, Denmark; Department of Computer Science and Software Engineering, Laval University, Quebec, QC, Canada"
+      orcid: "https://orcid.org/0000-0002-0630-027X"
+  journal: "bioRxiv"
+  year: 2026
+  month: 8
+  doi: 10.64898/2026.08.20.745946
+  notes: "Preprint"
+  # TODO when the paper is published: replace by the paper in Genome Biology and Evolution (its title is the title of this
+  # release), with year, volume, article number and doi.

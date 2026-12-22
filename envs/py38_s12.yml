@@ -1,0 +1,14 @@
+# ancprot-py38: the Python 3.8 interpreter used for revision/03_selection s12_q3_reps_newset.py
+# (Foldseek representatives of the selected set, report only).
+# As run: Python 3.8.8 of an Anaconda 2021.05 installation, started without -I, so that the
+# user site-packages took precedence: pandas 1.5.3, numpy 1.22.1 (with pytz 2022.7.1 and
+# python-dateutil 2.8.2). (With -I the same interpreter would load pandas 1.2.4 and numpy 1.20.1.)
+name: ancprot-py38
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8.8
+  - pandas=1.5.3
+  - numpy=1.22.1
+  - pytz=2022.7.1
+  - python-dateutil=2.8.2

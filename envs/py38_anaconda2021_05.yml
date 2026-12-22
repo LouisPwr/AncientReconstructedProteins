@@ -1,0 +1,18 @@
+# ancprot-py38-base: the Python 3.8 interpreter that ran most scripts of revision/01_perorf_damage,
+# revision/04_filter_provenance/first_version_2004 and revision/03_selection (s00-s11, s14-s20 Python steps),
+# and the run/control tables (standard library only). Not check_42_numbers.py: see envs/README.md.
+# As run: Python 3.8.8 of an Anaconda 2021.05 base installation, started as "python3 -I" (isolated mode, no user
+# site-packages): pandas 1.2.4, numpy 1.20.1, scipy 1.6.2, matplotlib 3.3.4. The deposit test run used the same
+# interpreter. The Anaconda 2021.05 installer itself
+# (Anaconda3-2021.05-Linux-x86_64.sh) gives exactly this environment.
+name: ancprot-py38-base
+channels:
+  - defaults
+dependencies:
+  - python=3.8.8
+  - pandas=1.2.4
+  - numpy=1.20.1
+  - scipy=1.6.2
+  - matplotlib=3.3.4
+  - python-dateutil=2.8.1
+  - pytz=2021.1

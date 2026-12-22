@@ -1,0 +1,10 @@
+# local configuration (copy of config.example.sh with the paths of your system)
+config.sh
+snakemake_pipeline/config/config.yaml
+snakemake_pipeline/config/cluster.yaml
+# Python and Jupyter caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Snakemake working state
+.snakemake/
