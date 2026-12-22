@@ -28,8 +28,8 @@ Kraft L, Sackett PW, Renaud G. 2026. Ancient Reconstructed Proteins: A Framework
 Protein Structures from Million-Year-Old Metagenomes. *bioRxiv*.
 https://doi.org/10.64898/2026.08.20.745946
 
-Code (release v2.0) and data: Zenodo, https://doi.org/10.5281/zenodo.25167330. The paper cites
-this version DOI. Citation metadata: [`CITATION.cff`](CITATION.cff).
+Code: release v2.0 of this repository. Data: Zenodo, https://doi.org/10.5281/zenodo.25167330 (the
+version DOI cited in the paper). Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## Data
 

@@ -3,7 +3,6 @@ message: "If you use this code, please cite the preferred citation (the preprint
 title: "Ancient Reconstructed Proteins: A Workflow for Recovering and Modeling Protein Structures from Ancient Metagenomes"
 type: software
 version: v2.0
-doi: 10.5281/zenodo.25167330
 repository-code: "https://github.com/LouisPwr/AncientReconstructedProteins"
 license: MIT
 authors:
@@ -22,7 +21,7 @@ authors:
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25167330
-    description: "Zenodo version DOI of release v2.0 (code and data), cited in the paper"
+    description: "Zenodo record with the data of the paper (version DOI cited in the paper)"
 preferred-citation:
   type: article
   title: "Ancient Reconstructed Proteins: A Framework for Resurrecting Protein Structures from Million-Year-Old Metagenomes"
