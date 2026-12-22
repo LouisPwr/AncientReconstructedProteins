@@ -19,7 +19,7 @@ number, table and figure of the paper and its Supplement.
 ## How to cite
 
 Kraft L, Sackett PW, Renaud G. Ancient Reconstructed Proteins: A Workflow for Recovering and
-Modeling Protein Structures from Ancient Metagenomes. *Genome Biology and Evolution*
+Modeling Protein Structures from Ancient Metagenomes.
 [JOURNAL REFERENCE].
 
 Until the paper is published, please cite the preprint:
