@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4 step 0 (NEW code, GBE revision, Dec 2026).
+A4 step 0 (NEW code, revision, Dec 2026).
 Builds the list of the 2,004 folded sequences, keyed on (run, assembler, orf_id), from the
 recovered selection output (server, read-only):
   P3/data/results/assembly-prokka-mmseqs-nr/merged/grouped/pathways/ancientMin100/KapK_uniq_asm/

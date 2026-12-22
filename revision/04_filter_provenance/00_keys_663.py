@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4b step 0 (adapted from A4 scripts/00_folded_set.py; GBE revision, Dec 2026).
+A4b step 0 (adapted from A4 scripts/00_folded_set.py; revision, Dec 2026).
 The NEW selected set (663 sequences) replaces the 2,004 folded sequences. Keys are (run, assembler, orf_id), read from
   $ANCPROT_WORK/03_selection/out/new_set.tsv
 (cross-checked against the selection output itself, S2_selection_rerun/out/step4_exact/KapK_{methanogen,methanotroph}.tsv).

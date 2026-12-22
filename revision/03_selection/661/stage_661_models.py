@@ -4,7 +4,7 @@
 # Logic unchanged.
 """Stage the selected model of each of the 661 sequences for Foldseek.
 
-Adapted from S2_selection_rerun/scripts/s18a_stage_663_models.py (GBE revision session 2) on 2026-12-20.
+Adapted from S2_selection_rerun/scripts/s18a_stage_663_models.py (revision session 2) on 2026-12-20.
 What changed: the models are not chosen again; the rows of the 661 (key assembler, orf_id of S3 core/set_661.tsv) are
 taken from S2 foldseek_663/models_663.tsv (the model with the highest pTM of 10, chosen in session 2 by the rule of
 notebook 07), and symlinks to the same PDB files are written to S3 core/foldseek_661/pdbs_661/<model>.pdb.

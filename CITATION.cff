@@ -44,5 +44,5 @@ preferred-citation:
   month: 8
   doi: 10.64898/2026.08.20.745946
   notes: "Preprint"
-  # TODO when the paper is published: replace by the paper in Genome Biology and Evolution (its title is the title of this
-  # release), with year, volume, article number and doi.
+  # TODO when the paper is published: replace by the paper (its title is the title of this release), with journal,
+  # year, volume, article number and doi.

@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh, read through revision/common/paths.py),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 """
-A4 step 4 (NEW code, GBE revision, Dec 2026). Builds the Analysis-4 tables for the 2,004 folded sequences.
+A4 step 4 (NEW code, revision, Dec 2026). Builds the Analysis-4 tables for the 2,004 folded sequences.
 Every join keys on (run, assembler, orf_id); orf_id alone is not unique (CarpeDeam safe/unsafe share IDs).
 
 Usage: python3 -I 04_build_tables.py OUTDIR

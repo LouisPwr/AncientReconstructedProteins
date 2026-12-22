@@ -2,10 +2,10 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
-# A4b step 3: copy of A4 scripts/03_nr_lookup.sh (GBE revision, Dec 2026). Changes: python interpreter path
+# A4b step 3: copy of A4 scripts/03_nr_lookup.sh (revision, Dec 2026). Changes: python interpreter path
 # (python3) and OUTDIR = SCRATCHDIR (03b writes SCRATCHDIR/nr_feb2025_records.tsv
 # for the accessions missing from A4; 03d merges). Original header follows.
-# A4 step 3 (NEW code, GBE revision, Dec 2026).
+# A4 step 3 (NEW code, revision, Dec 2026).
 # Retrieves Feb-2025 nr records (MMseqs2 DB ${ANCPROT_NR_DB:?}, `mmseqs databases NR`, nr.version
 # 1739893852 = 2025-02-18 15:50:52 UTC, 707,028,945 entries) for the accessions in SCRATCHDIR/accessions_for_nr.txt.
 # Three sequential passes, one process at a time (thread budget 1), idle I/O priority:

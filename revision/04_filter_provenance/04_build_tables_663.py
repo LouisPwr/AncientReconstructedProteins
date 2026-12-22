@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh, read through revision/common/paths.py),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 """
-A4b step 4: copy of A4 scripts/04_build_tables.py adapted to the NEW selected set of 663 (GBE revision, Dec 2026).
+A4b step 4: copy of A4 scripts/04_build_tables.py adapted to the NEW selected set of 663 (revision, Dec 2026).
 The table logic (title parsing, passed_on, passed_via, best matched hit, top hit, flags) is A4's, unchanged.
 Changes (marked "A4b:" in the code):
   - keys: OUTDIR/keys_663.tsv (from S2_selection_rerun/out/new_set.tsv) instead of folded_2004_keys.tsv;

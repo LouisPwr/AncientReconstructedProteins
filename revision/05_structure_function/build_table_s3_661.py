@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh, read through revision/common/paths.py),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # LOGIC CHANGE: re-pointed: the tool outputs it checks against now come from f3 step 4 (kegg_completeness_661.tsv, kegg_tool/661/) instead of the separate S3_661/kegg_tool folder (same tool call, same values); in_fig3C for the check is taken from fig3C_data_661.tsv (step 5). The table itself is computed as before.
-"""Supplementary Table S3 (TableS3_kegg_modules.tsv) for the 661 selected sequences (GBE revision, session 3,
+"""Supplementary Table S3 (TableS3_kegg_modules.tsv) for the 661 selected sequences (revision, session 3,
 2026-12-20).
 
 Adapted from revision/supplementary_tables/build/build_table_s3_663.py (session 2). What changed:

@@ -8,7 +8,7 @@ The damage criterion of the workflow is applied to AdDeam clusters (step 4: the 
 own assembly). This step also requires each selected sequence to pass the same criterion on its OWN reads:
 C->T substitution frequency above 0.05 at any of the first five positions from the 5' end.
 
-New script, GBE revision session 3 (2026-12-20). The criterion and the per-ORF values are those of
+New script, revision session 3 (2026-12-20). The criterion and the per-ORF values are those of
 S2_selection_rerun/scripts/s08_task3_perorf_damage.py (which only reported them).
 
 Inputs

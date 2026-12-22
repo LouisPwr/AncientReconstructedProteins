@@ -6,7 +6,7 @@
 A4b step 6 for the 661-sequence set: counts overall and by list and assembler (filter classes, which hit selected
 the ORF, superkingdoms, genus of the selecting entry, sensitivity subset 'clean_subset').
 
-Copied from A4b_filter_export_663/scripts/06_summary_663.py (GBE revision session 2) on 2026-12-20.
+Copied from A4b_filter_export_663/scripts/06_summary_663.py (revision session 2) on 2026-12-20.
 What changed:
   - a new first part (marked 'NEW') reads the A4b 663 tables and keeps the rows of the 661 sequences of
     S3 core/set_661.tsv (key run, assembler, orf_id); it writes them as filter_per_orf_661.tsv, filter_matches_661.tsv

@@ -4,7 +4,7 @@
 # Logic unchanged.
 # A4b: unchanged copy of A4 scripts/03b_nr_records.py, run with OUTDIR = SCRATCHDIR on the accessions missing from A4.
 """
-A4 step 3b (NEW code, GBE revision, Dec 2026). Called by 03_nr_lookup.sh.
+A4 step 3b (NEW code, revision, Dec 2026). Called by 03_nr_lookup.sh.
 For every accession in SCRATCHDIR/accessions_for_nr.txt: MMseqs2 id, verbatim nr_h header record of the
 Feb-2025 nr snapshot ($ANCPROT_NR_DB/nr_h, seek by nr_h.index offset), NCBI taxid (nr_mapping) and
 lineage from the taxonomy dump downloaded with the same DB (tmp/18120486438565023585/taxonomy/*.dmp, 2025-02-18).

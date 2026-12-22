@@ -4,7 +4,7 @@
 # Supplementary Figure S2. The output folder (environment variable FIGS10_OUT, scratch by default) now
 # defaults to $ANCPROT_WORK/figures/fig2/figS10. The sys.path entry for the style module of another project is
 # removed; the built-in fallback has the same constants.
-"""Supplementary Figure S10 (GBE revision): copy of A1 scripts/figures.py with reworded labels for panel (b)
+"""Supplementary Figure S10 (revision): copy of A1 scripts/figures.py with reworded labels for panel (b)
 (authenticated / not authenticated, best hit). Writes to a scratch dir; only fig2_identity_vs_damage is used.
 Original docstring: Step 6: draft figures (PNG + PDF) and the data behind each figure (TSV).
 

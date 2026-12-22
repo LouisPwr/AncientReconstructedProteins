@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # The host name is no longer printed to the log.
 # Logic unchanged.
-# Foldseek 11 clustering of the 661 selected models (GBE revision session 3, 2026-12-20).
+# Foldseek 11 clustering of the 661 selected models (revision session 3, 2026-12-20).
 # Adapted from S2_selection_rerun/scripts/s18_foldseek_663.sh, part (1) only. What changed: input pdbs_661/ (stage_661_models.py)
 # instead of pdbs_663/, output prefix cluster/new661, 2 threads on cores 122-123 (the 663 run used 6); the AFDB search
 # (part 2) is not repeated. The clustering parameters are those of the Methods and of the 663 run:

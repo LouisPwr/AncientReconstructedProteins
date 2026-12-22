@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
-# A4 step 1 (NEW code, GBE revision, Dec 2026).
+# A4 step 1 (NEW code, revision, Dec 2026).
 # For each of the 48 raw MMseqs2 nr TSVs (run x assembler) that contribute to the 2,004 folded ORFs,
 # keep every row whose line contains "<orf_id>\t" (fixed-string grep; column-1 exactness is re-checked
 # in 02_build_tables.py). One process at a time (thread budget 1), idle I/O priority.

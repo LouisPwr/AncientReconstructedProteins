@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh, read through revision/common/paths.py),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
-"""Supplementary Table S2 (TableS2_selection.tsv) for the 661 selected sequences (GBE revision, session 3, 2026-12-20).
+"""Supplementary Table S2 (TableS2_selection.tsv) for the 661 selected sequences (revision, session 3, 2026-12-20).
 
 Copied from revision/supplementary_tables/build/build_table_s2_663.py (session 2). What changed:
   - input: S3_661/core/a4b_661/filter_per_orf_661.tsv (the A4b per-ORF table filtered to the 661; same columns and

@@ -4,7 +4,7 @@
 # Logic unchanged.
 """Shared paths and helpers for the f3_661 scripts (Fig. 3 / Table 3 / KEGG completeness for the 661-sequence set).
 
-Copied from S2_selection_rerun/f3_663/scripts/f3common.py (GBE revision session 2) on 2026-12-20. What changed:
+Copied from S2_selection_rerun/f3_663/scripts/f3common.py (revision session 2) on 2026-12-20. What changed:
   - SET / TAG: the selected set. '661' (default) reads the 661 inputs of S3_661/core and writes to S3_661/core/f3_661/.
     '663' (environment F3_SET=663, together with F3_OUT=<check dir>) reads the session-2 inputs of the 663; it is
     used only to check that these copies reproduce the f3_663 outputs. Every file name and column name that carried

@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh, read through revision/common/paths.py),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Output fig2_numbers.tsv goes to $ANCPROT_WORK/figures/fig2/ (was the folder of the script).
-"""Numbers for the text around the revised Figure 2 (GBE revision, analysis A1).
+"""Numbers for the text around the revised Figure 2 (revision, analysis A1).
 
 Input : A1/orf_table_kapk.tsv.gz (one row per KapK ORF, 1,931,752 rows; see A1/README.md)
 Output: fig2_numbers.tsv (quantity, value) next to this script; the same lines on stdout.

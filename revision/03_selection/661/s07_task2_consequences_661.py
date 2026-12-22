@@ -4,7 +4,7 @@
 # Logic unchanged.
 """Task 2 counts and consequences of the selection design, recomputed for the 661-sequence set.
 
-Copied from S2_selection_rerun/scripts/s07_task2_consequences.py (GBE revision session 2) on 2026-12-20.
+Copied from S2_selection_rerun/scripts/s07_task2_consequences.py (revision session 2) on 2026-12-20.
 What changed:
   - inputs are read from S2_selection_rerun/out/ by absolute path (unchanged files); the selected set is
     S3 core/set_661.tsv instead of S2 out/new_set.tsv; outputs go to S3 core/selection/ with suffix _661;

@@ -2,7 +2,7 @@
 # Changed for the deposit: server paths -> ANCPROT_ variables (config.example.sh),
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
-# A4 step 6 (NEW code, GBE revision, Dec 2026): evidence for how the two ID lists were built.
+# A4 step 6 (NEW code, revision, Dec 2026): evidence for how the two ID lists were built.
 # One sequential pass over the Feb-2025 MMseqs2 header DB nr_h (86.6 GB), 1 process, idle I/O priority:
 #   grep -a -i -e ethanogen -e methan  -> every nr_h record that contains 'ethanogen' or 'methan' in any case
 # (superset of both candidate commands and of a true "methan" filter). 06b_list_evidence.py then tests whether

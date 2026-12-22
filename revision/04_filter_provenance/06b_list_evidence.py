@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4 step 6b (NEW code, GBE revision, Dec 2026). Called by 06_list_evidence.sh.
+A4 step 6b (NEW code, revision, Dec 2026). Called by 06_list_evidence.sh.
 Input : GREP_OUT = output of  LC_ALL=C grep -a -i -e ethanogen -e methan $ANCPROT_NR_DB/nr_h
 Output: OUTDIR/list_pattern_evidence.tsv  (section, list, item, n)
 Tests:

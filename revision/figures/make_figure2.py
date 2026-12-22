@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Comments and docstrings: American spelling.
 # The PNGs that went into the manuscript folder are written to $ANCPROT_WORK/figures/paper/ instead.
-"""Revised Figure 2 (GBE revision) and two supplementary figures.
+"""Revised Figure 2 (revision) and two supplementary figures.
 
 Figure 2
   A) cluster-level damage curves over 25 positions (C->T from the 5' end, G->A from the 3' end),

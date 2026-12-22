@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4b step 2 (adapted from A4 scripts/02_collect_raw_hits.py; GBE revision, Dec 2026).
+A4b step 2 (adapted from A4 scripts/02_collect_raw_hits.py; revision, Dec 2026).
 Builds raw_hits_663.tsv.gz = every raw MMseqs2 nr hit of the 663 selected ORFs, with ranks, in A4's format:
   - the 646 keys also among the 2,004: rows copied unchanged from A4_filter_export/raw_hits_2004.tsv.gz;
   - the 17 new keys: from the step-1 grep extracts, ranked with A4's code (contiguity / E-value order checked).

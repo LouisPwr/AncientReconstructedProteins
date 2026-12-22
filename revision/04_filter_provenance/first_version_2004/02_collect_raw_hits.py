@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4 step 2 (NEW code, GBE revision, Dec 2026).
+A4 step 2 (NEW code, revision, Dec 2026).
 Collapses the per-file raw-hit extracts (step 1) into one table with ranks, and checks them.
 
 Raw MMseqs2 TSV (no header, 20 columns, Feb/Mar-2025 easy-search output):

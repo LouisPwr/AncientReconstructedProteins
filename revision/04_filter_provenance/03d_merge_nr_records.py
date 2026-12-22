@@ -3,7 +3,7 @@
 # interpreter paths -> python3 (environment: see README.md in this folder), CPU pinning dropped.
 # Logic unchanged.
 """
-A4b step 3d (NEW, GBE revision, Dec 2026).
+A4b step 3d (NEW, revision, Dec 2026).
 Writes OUTDIR/nr_feb2025_records_663.tsv: the Feb-2025 nr record + taxonomy (A4 format, same columns) of every accession
 needed for the 663 (SCRATCHDIR/accessions_needed.txt: top raw hit, top alnlen>=100 hit, matched target).
 Rows are taken unchanged from A4_filter_export/nr_feb2025_records.tsv when present; the others from

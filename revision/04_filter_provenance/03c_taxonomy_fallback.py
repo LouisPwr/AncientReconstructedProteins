@@ -4,7 +4,7 @@
 # Logic unchanged.
 # A4b: unchanged copy of A4 scripts/03c_taxonomy_fallback.py, run on SCRATCHDIR/nr_feb2025_records.tsv (missing accessions only).
 """
-A4 step 3c (NEW code, GBE revision, Dec 2026). Adds a taxonomy fallback to OUTDIR/nr_feb2025_records.tsv.
+A4 step 3c (NEW code, revision, Dec 2026). Adds a taxonomy fallback to OUTDIR/nr_feb2025_records.tsv.
 600 of the 7,180 accessions have no entry in the Feb-2025 nr_mapping (mostly MAG proteins titled
 '[Euryarchaeota archaeon]', '[Methanophagales archaeon]', ...). For these, the organism name of the first defline
 (text in the final [...]) is looked up in names.dmp of the same taxonomy dump (any name class); if all taxids with
