@@ -1,7 +1,7 @@
 # 05_structure_function: structure statistics, KEGG modules, Figure 3, Table 3, Supplementary Table S3
 
 `f3_661/` computes everything about the models and annotations of the 661 selected sequences: model and
-representative tables, the structure statistics of Figure 3A/B (Supplementary Table S7), the pooled KO list, KEGG
+representative tables, the structure statistics of Figure 3A/B (Supplementary Table S8), the pooled KO list, KEGG
 module completeness, Figure 3C, Table 3, the sensitivity subset and the manuscript version of Figure 3.
 `build_table_s3_661.py` writes Supplementary Table S3.
 
@@ -16,14 +16,14 @@ tables for comparison (`$ANCPROT_FIRST_VERSION/F3_recompute/`). All shared paths
 | Script | What it does | Main outputs (in `OUT`) | Paper item |
 |---|---|---|---|
 | `f3_661/f3common.py` | Paths, set definition (661; 663 only as a regression check with `F3_SET=663 F3_OUT=<dir>`), logger, helpers. | | |
-| `f3_661/01_build_tables_661.py` | Per-model table (selected model, pTM, pLDDT, best AlphaFold DB hit, TM-score, identity, reference pLDDT, cluster) and representatives. | `models_661_full.tsv`, `reps_661.tsv` | Figure 3A/B; Table S7 |
-| `f3_661/02_stats_fig3AB_661.py` | Figure 3A/B numbers: representatives with a methanogen-list hit and an AlphaFold DB hit (439), TM-score >= 0.8 (340), pLDDT >= 90 and TM-score >= 0.8 (219), and the other counts and medians; counts by assembler configuration. | `fig3_summary_counts_661.tsv`, `fig3_counts_by_assembler_661.tsv`, `fig3AB_points_661*.tsv` | Figure 3A/B; Methods and Results counts; Table S7 |
+| `f3_661/01_build_tables_661.py` | Per-model table (selected model, pTM, pLDDT, best AlphaFold DB hit, TM-score, identity, reference pLDDT, cluster) and representatives. | `models_661_full.tsv`, `reps_661.tsv` | Figure 3A/B; Table S8 |
+| `f3_661/02_stats_fig3AB_661.py` | Figure 3A/B numbers: representatives with a methanogen-list hit and an AlphaFold DB hit (439), TM-score >= 0.8 (340), pLDDT >= 90 and TM-score >= 0.8 (219), and the other counts and medians; counts by assembler configuration. | `fig3_summary_counts_661.tsv`, `fig3_counts_by_assembler_661.tsv`, `fig3AB_points_661*.tsv` | Figure 3A/B; Methods and Results counts; Table S8 |
 | `f3_661/03_ko_lists_661.py` | eggNOG annotation of all 661 (first batch from the original run, the 17 from `03_selection`) and pooled KO lists (all sequences; cluster representatives). | `eggnog_661.tsv`, `KO_list_661.csv`, `KO_list_reps_661.csv`, `KO_support_661.tsv`, `new_KOs_vs_original.tsv` | KO list (Zenodo); 647 annotated |
 | `f3_661/04_kegg_completeness_tool_661.py` | **Deposit version** (see below): KEGG module completeness with kegg-pathways-completeness 1.3.0 (`give_completeness`) on the pooled list and on the representatives; checks that the same call reproduces the first-version tool output byte for byte. | `kegg_completeness_661.tsv`, `kegg_tool/<run>/` | 64 of 118 modules above 0; the 445 representatives give the same completeness; Table S3 |
 | `f3_661/05_supp_table_fig3C_661.py` | Module table with KO support; Figure 3C data (energy-metabolism modules, one per short name). | `supp_table_kegg_modules_661.tsv`, `supp_table_kegg_module_KO_support_long_661.tsv`, `fig3C_data_661.tsv`, `fig3C_compare_661*.tsv` | Figure 3C (14 modules) |
 | `f3_661/06_table3_661.py` | Table 3 (KOs of the Figure 3C module classes and their sequences). | `table3_661*.tsv`, `table3_class_KOs_661.tsv` | Table 3 |
 | `f3_661/07_plot_fig3_661.py` | Draft Figure 3 (with the first-version values of Figure 3C as dashed lines). | `figures/fig3_661*.{png,pdf}` | draft |
-| `f3_661/08_sensitivity_subset_661.py` | Statistics restricted to the sequences whose best hit is on a list (650 sequences, 432 representatives). | `sensitivity_661_summary_counts.tsv`, `sensitivity_661_fractions.tsv` | Supplementary Section S4 (sensitivity); Table S7 |
+| `f3_661/08_sensitivity_subset_661.py` | Statistics restricted to the sequences whose best hit is on a list (650 sequences, 432 representatives). | `sensitivity_661_summary_counts.tsv`, `sensitivity_661_fractions.tsv` | Supplementary Section S4 (sensitivity); Table S8 |
 | `f3_661/09_fig3_manuscript.py` | Manuscript version of Figure 3. | `figures/Figure_3_manuscript.{png,pdf}` | Figure 3 |
 | `f3_661/fig3_panels_core.py` | Style constants and panel functions of the first-version Figure 3 script (verbatim). | | Figure 3 |
 | `f3_661/run_all.sh` | Runs steps 1-9 in order and stops if any `CHECK FAIL` line is logged. | `logs/` | |
